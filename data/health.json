@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-04T05:58:12+00:00",
+ "run_at": "2026-12-05T14:23:43+00:00",
  "mode": "live",
  "dealers": {
   "active-mobility": {
@@ -43,7 +43,7 @@
   "mobility-giant": {
    "status": "ok",
    "count": 81,
-   "previous_count": 88,
+   "previous_count": 81,
    "dropped": {},
    "messages": []
   },
@@ -82,8 +82,8 @@
   },
   "gms-mobility": {
    "status": "ok",
-   "count": 300,
-   "previous_count": 302,
+   "count": 304,
+   "previous_count": 300,
    "dropped": {
     "below minimum price": 18,
     "listed as new": 1,
@@ -93,7 +93,7 @@
   },
   "the-mobility-shop": {
    "status": "ok",
-   "count": 33,
+   "count": 32,
    "previous_count": 33,
    "dropped": {
     "below minimum price": 3
@@ -143,14 +143,11 @@
    "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/pipeline.py\", line 228, in run\n    raw = adapter.fetch(dealer, fetcher)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/adapters/woocommerce.py\", line 28, in fetch\n    batch = fetcher.get_json(url)\n            ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/fetch.py\", line 87, in get_json\n    return self.get(url).json()\n           ^^^^^^^^^^^^^\nhttpx.HTTPStatusError: Client error '403 Forbidden' for url 'https://thehearingandmobilitystore.co.uk/wp-json/wc/store/v1/products?category=used-mobility-scooters&per_page=100'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n"
   },
   "arb-mobility": {
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 8,
    "previous_count": 8,
    "dropped": {},
-   "messages": [
-    "ReadTimeout: The read operation timed out"
-   ],
-   "trace": "Traceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httpx/_transports/default.py\", line 101, in map_httpcore_exceptions\n    yield\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httpx/_transports/default.py\", line 250, in handle_request\n    resp = self._pool.handle_request(req)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httpcore/_sync/connection_pool.py\", line 256, in handle_request\n    raise exc from None\nhttpcore.ReadTimeout: The read operation timed out\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/pipeline.py\", line 228, in run\n    raw = adapter.fetch(dealer, fetcher)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/adapters/woocommerce.py\", line 28, in fetch\n    batch = fetcher.get_json(url)\n            ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/fetch.py\", line 87, in get_json\n    return self.get(url).json()\n           ^^^^^^^^^^^^^\nhttpx.ReadTimeout: The read operation timed out\n"
+   "messages": []
   }
  }
 }
