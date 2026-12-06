@@ -96,7 +96,7 @@
   "price_basis": "no_vat",
   "lat": 51.29538,
   "lng": 0.195154,
-  "listing_count": 85,
+  "listing_count": 82,
   "clearance_count": 0
  },
  {
@@ -180,7 +180,7 @@
   "price_basis": "check",
   "lat": 51.882047,
   "lng": 0.929895,
-  "listing_count": 305,
+  "listing_count": 304,
   "clearance_count": 46
  },
  {
@@ -198,7 +198,7 @@
   "price_basis": "check",
   "lat": 50.788484,
   "lng": -1.911999,
-  "listing_count": 33,
+  "listing_count": 32,
   "clearance_count": 1
  },
  {
@@ -216,7 +216,7 @@
   "price_basis": "vat_relief",
   "lat": 53.595249,
   "lng": -0.6416,
-  "listing_count": 171,
+  "listing_count": 170,
   "clearance_count": 0
  },
  {

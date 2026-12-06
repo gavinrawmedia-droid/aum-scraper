@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-05T14:23:43+00:00",
+ "run_at": "2026-12-06T14:26:32+00:00",
  "mode": "live",
  "dealers": {
   "active-mobility": {
@@ -42,7 +42,7 @@
   },
   "mobility-giant": {
    "status": "ok",
-   "count": 81,
+   "count": 80,
    "previous_count": 81,
    "dropped": {},
    "messages": []
@@ -82,8 +82,8 @@
   },
   "gms-mobility": {
    "status": "ok",
-   "count": 304,
-   "previous_count": 300,
+   "count": 303,
+   "previous_count": 304,
    "dropped": {
     "below minimum price": 18,
     "listed as new": 1,
@@ -94,7 +94,7 @@
   "the-mobility-shop": {
    "status": "ok",
    "count": 32,
-   "previous_count": 33,
+   "previous_count": 32,
    "dropped": {
     "below minimum price": 3
    },
