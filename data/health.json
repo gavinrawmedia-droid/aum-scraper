@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-07T17:01:49+00:00",
+ "run_at": "2026-12-08T16:44:12+00:00",
  "mode": "live",
  "dealers": {
   "active-mobility": {
@@ -25,7 +25,7 @@
   },
   "mobility-world": {
    "status": "ok",
-   "count": 9,
+   "count": 8,
    "previous_count": 9,
    "dropped": {},
    "messages": []
@@ -42,8 +42,8 @@
   },
   "mobility-giant": {
    "status": "ok",
-   "count": 83,
-   "previous_count": 80,
+   "count": 81,
+   "previous_count": 83,
    "dropped": {},
    "messages": []
   },
@@ -72,18 +72,18 @@
   },
   "fenetic-wellbeing": {
    "status": "ok",
-   "count": 17,
-   "previous_count": 16,
+   "count": 18,
+   "previous_count": 17,
    "dropped": {
-    "not mobility equipment": 3,
-    "below minimum price": 6
+    "below minimum price": 7,
+    "not mobility equipment": 3
    },
    "messages": []
   },
   "gms-mobility": {
    "status": "ok",
-   "count": 302,
-   "previous_count": 303,
+   "count": 304,
+   "previous_count": 302,
    "dropped": {
     "below minimum price": 18,
     "listed as new": 1,
@@ -94,7 +94,7 @@
   "the-mobility-shop": {
    "status": "ok",
    "count": 31,
-   "previous_count": 32,
+   "previous_count": 31,
    "dropped": {
     "below minimum price": 3
    },
@@ -102,8 +102,8 @@
   },
   "eden-mobility": {
    "status": "ok",
-   "count": 172,
-   "previous_count": 170,
+   "count": 176,
+   "previous_count": 172,
    "dropped": {},
    "messages": []
   },
@@ -144,7 +144,7 @@
   },
   "arb-mobility": {
    "status": "ok",
-   "count": 8,
+   "count": 9,
    "previous_count": 8,
    "dropped": {},
    "messages": []
