@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-10T20:54:06+00:00",
+ "run_at": "2026-12-11T21:59:00+00:00",
  "mode": "live",
  "dealers": {
   "active-mobility": {
@@ -18,7 +18,7 @@
   },
   "mobility-solutions": {
    "status": "ok",
-   "count": 52,
+   "count": 39,
    "previous_count": 52,
    "dropped": {},
    "messages": []
@@ -32,7 +32,7 @@
   },
   "seacroft-mobility": {
    "status": "ok",
-   "count": 27,
+   "count": 26,
    "previous_count": 27,
    "dropped": {
     "listed as new": 1,
@@ -42,8 +42,8 @@
   },
   "mobility-giant": {
    "status": "ok",
-   "count": 86,
-   "previous_count": 80,
+   "count": 87,
+   "previous_count": 86,
    "dropped": {},
    "messages": []
   },
@@ -82,8 +82,8 @@
   },
   "gms-mobility": {
    "status": "ok",
-   "count": 317,
-   "previous_count": 310,
+   "count": 326,
+   "previous_count": 317,
    "dropped": {
     "below minimum price": 18,
     "listed as new": 1,
@@ -102,7 +102,7 @@
   },
   "eden-mobility": {
    "status": "ok",
-   "count": 175,
+   "count": 176,
    "previous_count": 175,
    "dropped": {},
    "messages": []
@@ -143,11 +143,14 @@
    "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/pipeline.py\", line 228, in run\n    raw = adapter.fetch(dealer, fetcher)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/adapters/woocommerce.py\", line 28, in fetch\n    batch = fetcher.get_json(url)\n            ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/fetch.py\", line 87, in get_json\n    return self.get(url).json()\n           ^^^^^^^^^^^^^\nhttpx.HTTPStatusError: Client error '403 Forbidden' for url 'https://thehearingandmobilitystore.co.uk/wp-json/wc/store/v1/products?category=used-mobility-scooters&per_page=100'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n"
   },
   "arb-mobility": {
-   "status": "ok",
-   "count": 9,
+   "status": "error",
+   "count": 0,
    "previous_count": 9,
    "dropped": {},
-   "messages": []
+   "messages": [
+    "HTTPStatusError: Client error '401 Unauthorized' for url 'https://www.arbmobility.co.uk/wp-json/wc/store/v1/products?category=refurbished-mobility-scooters&per_page=100'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401"
+   ],
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/pipeline.py\", line 228, in run\n    raw = adapter.fetch(dealer, fetcher)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/adapters/woocommerce.py\", line 28, in fetch\n    batch = fetcher.get_json(url)\n            ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/fetch.py\", line 87, in get_json\n    return self.get(url).json()\n           ^^^^^^^^^^^^^\nhttpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://www.arbmobility.co.uk/wp-json/wc/store/v1/products?category=refurbished-mobility-scooters&per_page=100'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401\n"
   }
  }
 }

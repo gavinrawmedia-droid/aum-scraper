@@ -96,7 +96,7 @@
   "price_basis": "no_vat",
   "lat": 51.29538,
   "lng": 0.195154,
-  "listing_count": 90,
+  "listing_count": 93,
   "clearance_count": 0
  },
  {
@@ -180,8 +180,8 @@
   "price_basis": "check",
   "lat": 51.882047,
   "lng": 0.929895,
-  "listing_count": 320,
-  "clearance_count": 52
+  "listing_count": 326,
+  "clearance_count": 54
  },
  {
   "id": "the-mobility-shop",
@@ -216,7 +216,7 @@
   "price_basis": "vat_relief",
   "lat": 53.595249,
   "lng": -0.6416,
-  "listing_count": 175,
+  "listing_count": 176,
   "clearance_count": 0
  },
  {
