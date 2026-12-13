@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-12T20:45:09+00:00",
+ "run_at": "2026-12-13T19:56:57+00:00",
  "mode": "live",
  "dealers": {
   "active-mobility": {
@@ -33,7 +33,7 @@
   "seacroft-mobility": {
    "status": "ok",
    "count": 46,
-   "previous_count": 26,
+   "previous_count": 46,
    "dropped": {
     "listed as new": 1,
     "below minimum price": 2,
@@ -83,8 +83,8 @@
   },
   "gms-mobility": {
    "status": "ok",
-   "count": 324,
-   "previous_count": 326,
+   "count": 323,
+   "previous_count": 324,
    "dropped": {
     "below minimum price": 18,
     "listed as new": 1,
