@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-13T19:56:57+00:00",
+ "run_at": "2026-12-14T22:41:39+00:00",
  "mode": "live",
  "dealers": {
   "active-mobility": {
@@ -43,7 +43,7 @@
   },
   "mobility-giant": {
    "status": "ok",
-   "count": 87,
+   "count": 78,
    "previous_count": 87,
    "dropped": {},
    "messages": []
@@ -73,7 +73,7 @@
   },
   "fenetic-wellbeing": {
    "status": "ok",
-   "count": 18,
+   "count": 17,
    "previous_count": 18,
    "dropped": {
     "below minimum price": 7,
@@ -84,7 +84,7 @@
   "gms-mobility": {
    "status": "ok",
    "count": 323,
-   "previous_count": 324,
+   "previous_count": 323,
    "dropped": {
     "below minimum price": 18,
     "listed as new": 1,
@@ -97,13 +97,13 @@
    "count": 31,
    "previous_count": 31,
    "dropped": {
-    "below minimum price": 3
+    "below minimum price": 2
    },
    "messages": []
   },
   "eden-mobility": {
    "status": "ok",
-   "count": 176,
+   "count": 175,
    "previous_count": 176,
    "dropped": {},
    "messages": []
@@ -134,14 +134,11 @@
    "messages": []
   },
   "hearing-and-mobility-store": {
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 11,
    "previous_count": 13,
    "dropped": {},
-   "messages": [
-    "HTTPStatusError: Client error '403 Forbidden' for url 'https://thehearingandmobilitystore.co.uk/wp-json/wc/store/v1/products?category=used-mobility-scooters&per_page=100'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-   ],
-   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/pipeline.py\", line 228, in run\n    raw = adapter.fetch(dealer, fetcher)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/adapters/woocommerce.py\", line 28, in fetch\n    batch = fetcher.get_json(url)\n            ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/fetch.py\", line 87, in get_json\n    return self.get(url).json()\n           ^^^^^^^^^^^^^\nhttpx.HTTPStatusError: Client error '403 Forbidden' for url 'https://thehearingandmobilitystore.co.uk/wp-json/wc/store/v1/products?category=used-mobility-scooters&per_page=100'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n"
+   "messages": []
   },
   "arb-mobility": {
    "status": "ok",
