@@ -96,7 +96,7 @@
   "price_basis": "no_vat",
   "lat": 51.29538,
   "lng": 0.195154,
-  "listing_count": 90,
+  "listing_count": 81,
   "clearance_count": 0
  },
  {
@@ -165,7 +165,7 @@
   "lat": 53.945759,
   "lng": -2.016909,
   "listing_count": 11,
-  "clearance_count": 18
+  "clearance_count": 17
  },
  {
   "id": "gms-mobility",
@@ -198,8 +198,8 @@
   "price_basis": "check",
   "lat": 50.788484,
   "lng": -1.911999,
-  "listing_count": 31,
-  "clearance_count": 1
+  "listing_count": 34,
+  "clearance_count": 2
  },
  {
   "id": "eden-mobility",
@@ -216,7 +216,7 @@
   "price_basis": "vat_relief",
   "lat": 53.595249,
   "lng": -0.6416,
-  "listing_count": 176,
+  "listing_count": 175,
   "clearance_count": 0
  },
  {
