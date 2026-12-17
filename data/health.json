@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-16T15:59:14+00:00",
+ "run_at": "2026-12-17T11:42:18+00:00",
  "mode": "live",
  "dealers": {
   "active-mobility": {
@@ -26,24 +26,23 @@
   "mobility-world": {
    "status": "ok",
    "count": 12,
-   "previous_count": 8,
+   "previous_count": 12,
    "dropped": {},
    "messages": []
   },
   "seacroft-mobility": {
-   "status": "error",
+   "status": "warning",
    "count": 0,
    "previous_count": 46,
    "dropped": {},
    "messages": [
-    "HTTPStatusError: Client error '401 Unauthorized' for url 'https://www.seacroftmobility.com/collections/all-used-products/products.json?limit=250'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401"
-   ],
-   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/pipeline.py\", line 228, in run\n    raw = adapter.fetch(dealer, fetcher)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/adapters/shopify.py\", line 33, in fetch\n    data = fetcher.get_json(url)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/fetch.py\", line 87, in get_json\n    return self.get(url).json()\n           ^^^^^^^^^^^^^\nhttpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://www.seacroftmobility.com/collections/all-used-products/products.json?limit=250'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401\n"
+    "No items found - the dealer may have changed their site"
+   ]
   },
   "mobility-giant": {
    "status": "ok",
-   "count": 73,
-   "previous_count": 81,
+   "count": 71,
+   "previous_count": 73,
    "dropped": {},
    "messages": []
   },
@@ -82,8 +81,8 @@
   },
   "gms-mobility": {
    "status": "ok",
-   "count": 321,
-   "previous_count": 320,
+   "count": 327,
+   "previous_count": 321,
    "dropped": {
     "below minimum price": 18,
     "listed as new": 1,
@@ -133,11 +132,14 @@
    "messages": []
   },
   "hearing-and-mobility-store": {
-   "status": "ok",
-   "count": 11,
+   "status": "error",
+   "count": 0,
    "previous_count": 11,
    "dropped": {},
-   "messages": []
+   "messages": [
+    "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   ],
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/pipeline.py\", line 228, in run\n    raw = adapter.fetch(dealer, fetcher)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/adapters/woocommerce.py\", line 28, in fetch\n    batch = fetcher.get_json(url)\n            ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/fetch.py\", line 87, in get_json\n    return self.get(url).json()\n           ^^^^^^^^^^^^^^^^^^^^\njson.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)\n"
   },
   "arb-mobility": {
    "status": "error",
