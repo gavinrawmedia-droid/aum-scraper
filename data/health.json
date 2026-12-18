@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-17T11:42:18+00:00",
+ "run_at": "2026-12-18T11:20:25+00:00",
  "mode": "live",
  "dealers": {
   "active-mobility": {
@@ -33,7 +33,7 @@
   "seacroft-mobility": {
    "status": "warning",
    "count": 0,
-   "previous_count": 46,
+   "previous_count": 0,
    "dropped": {},
    "messages": [
     "No items found - the dealer may have changed their site"
@@ -41,8 +41,8 @@
   },
   "mobility-giant": {
    "status": "ok",
-   "count": 71,
-   "previous_count": 73,
+   "count": 74,
+   "previous_count": 71,
    "dropped": {},
    "messages": []
   },
@@ -71,7 +71,7 @@
   },
   "fenetic-wellbeing": {
    "status": "ok",
-   "count": 17,
+   "count": 16,
    "previous_count": 17,
    "dropped": {
     "below minimum price": 7,
@@ -81,8 +81,8 @@
   },
   "gms-mobility": {
    "status": "ok",
-   "count": 327,
-   "previous_count": 321,
+   "count": 331,
+   "previous_count": 327,
    "dropped": {
     "below minimum price": 18,
     "listed as new": 1,
@@ -137,19 +137,16 @@
    "previous_count": 11,
    "dropped": {},
    "messages": [
-    "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "HTTPStatusError: Server error '529 <none>' for url 'https://thehearingandmobilitystore.co.uk/wp-json/wc/store/v1/products?category=used-mobility-scooters&per_page=100'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/529"
    ],
-   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/pipeline.py\", line 228, in run\n    raw = adapter.fetch(dealer, fetcher)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/adapters/woocommerce.py\", line 28, in fetch\n    batch = fetcher.get_json(url)\n            ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/fetch.py\", line 87, in get_json\n    return self.get(url).json()\n           ^^^^^^^^^^^^^^^^^^^^\njson.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)\n"
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/pipeline.py\", line 228, in run\n    raw = adapter.fetch(dealer, fetcher)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/adapters/woocommerce.py\", line 28, in fetch\n    batch = fetcher.get_json(url)\n            ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/fetch.py\", line 87, in get_json\n    return self.get(url).json()\n           ^^^^^^^^^^^^^\nhttpx.HTTPStatusError: Server error '529 <none>' for url 'https://thehearingandmobilitystore.co.uk/wp-json/wc/store/v1/products?category=used-mobility-scooters&per_page=100'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/529\n"
   },
   "arb-mobility": {
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 9,
    "previous_count": 9,
    "dropped": {},
-   "messages": [
-    "HTTPStatusError: Client error '401 Unauthorized' for url 'https://www.arbmobility.co.uk/wp-json/wc/store/v1/products?category=refurbished-mobility-scooters&per_page=100'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401"
-   ],
-   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/pipeline.py\", line 228, in run\n    raw = adapter.fetch(dealer, fetcher)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/adapters/woocommerce.py\", line 28, in fetch\n    batch = fetcher.get_json(url)\n            ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/fetch.py\", line 87, in get_json\n    return self.get(url).json()\n           ^^^^^^^^^^^^^\nhttpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://www.arbmobility.co.uk/wp-json/wc/store/v1/products?category=refurbished-mobility-scooters&per_page=100'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401\n"
+   "messages": []
   }
  }
 }
