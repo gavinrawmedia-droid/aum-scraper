@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-18T11:20:25+00:00",
+ "run_at": "2026-12-19T10:47:12+00:00",
  "mode": "live",
  "dealers": {
   "active-mobility": {
@@ -41,8 +41,8 @@
   },
   "mobility-giant": {
    "status": "ok",
-   "count": 74,
-   "previous_count": 71,
+   "count": 77,
+   "previous_count": 74,
    "dropped": {},
    "messages": []
   },
@@ -72,7 +72,7 @@
   "fenetic-wellbeing": {
    "status": "ok",
    "count": 16,
-   "previous_count": 17,
+   "previous_count": 16,
    "dropped": {
     "below minimum price": 7,
     "not mobility equipment": 3
@@ -81,8 +81,8 @@
   },
   "gms-mobility": {
    "status": "ok",
-   "count": 331,
-   "previous_count": 327,
+   "count": 335,
+   "previous_count": 331,
    "dropped": {
     "below minimum price": 18,
     "listed as new": 1,
