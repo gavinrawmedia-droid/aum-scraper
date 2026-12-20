@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-19T10:47:12+00:00",
+ "run_at": "2026-12-20T10:51:06+00:00",
  "mode": "live",
  "dealers": {
   "active-mobility": {
@@ -42,7 +42,7 @@
   "mobility-giant": {
    "status": "ok",
    "count": 77,
-   "previous_count": 74,
+   "previous_count": 77,
    "dropped": {},
    "messages": []
   },
@@ -81,8 +81,8 @@
   },
   "gms-mobility": {
    "status": "ok",
-   "count": 335,
-   "previous_count": 331,
+   "count": 333,
+   "previous_count": 335,
    "dropped": {
     "below minimum price": 18,
     "listed as new": 1,
@@ -137,9 +137,9 @@
    "previous_count": 11,
    "dropped": {},
    "messages": [
-    "HTTPStatusError: Server error '529 <none>' for url 'https://thehearingandmobilitystore.co.uk/wp-json/wc/store/v1/products?category=used-mobility-scooters&per_page=100'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/529"
+    "HTTPStatusError: Client error '403 Forbidden' for url 'https://thehearingandmobilitystore.co.uk/cgi-sys/suspendedpage.cgi?category=used-mobility-scooters&per_page=100'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
    ],
-   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/pipeline.py\", line 228, in run\n    raw = adapter.fetch(dealer, fetcher)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/adapters/woocommerce.py\", line 28, in fetch\n    batch = fetcher.get_json(url)\n            ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/fetch.py\", line 87, in get_json\n    return self.get(url).json()\n           ^^^^^^^^^^^^^\nhttpx.HTTPStatusError: Server error '529 <none>' for url 'https://thehearingandmobilitystore.co.uk/wp-json/wc/store/v1/products?category=used-mobility-scooters&per_page=100'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/529\n"
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/pipeline.py\", line 228, in run\n    raw = adapter.fetch(dealer, fetcher)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/adapters/woocommerce.py\", line 28, in fetch\n    batch = fetcher.get_json(url)\n            ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/aum-scraper/aum-scraper/aum_scraper/fetch.py\", line 87, in get_json\n    return self.get(url).json()\n           ^^^^^^^^^^^^^\nhttpx.HTTPStatusError: Client error '403 Forbidden' for url 'https://thehearingandmobilitystore.co.uk/cgi-sys/suspendedpage.cgi?category=used-mobility-scooters&per_page=100'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403\n"
   },
   "arb-mobility": {
    "status": "ok",
