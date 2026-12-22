@@ -96,7 +96,7 @@
   "price_basis": "no_vat",
   "lat": 51.29538,
   "lng": 0.195154,
-  "listing_count": 77,
+  "listing_count": 76,
   "clearance_count": 0
  },
  {
@@ -164,8 +164,8 @@
   "price_basis": "vat_relief",
   "lat": 53.945759,
   "lng": -2.016909,
-  "listing_count": 10,
-  "clearance_count": 16
+  "listing_count": 11,
+  "clearance_count": 17
  },
  {
   "id": "gms-mobility",
@@ -216,7 +216,7 @@
   "price_basis": "vat_relief",
   "lat": 53.595249,
   "lng": -0.6416,
-  "listing_count": 181,
+  "listing_count": 183,
   "clearance_count": 0
  },
  {
