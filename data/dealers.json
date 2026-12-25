@@ -96,7 +96,7 @@
   "price_basis": "no_vat",
   "lat": 51.29538,
   "lng": 0.195154,
-  "listing_count": 80,
+  "listing_count": 76,
   "clearance_count": 0
  },
  {
@@ -165,7 +165,7 @@
   "lat": 53.945759,
   "lng": -2.016909,
   "listing_count": 12,
-  "clearance_count": 18
+  "clearance_count": 17
  },
  {
   "id": "gms-mobility",
@@ -180,8 +180,8 @@
   "price_basis": "check",
   "lat": 51.882047,
   "lng": 0.929895,
-  "listing_count": 346,
-  "clearance_count": 56
+  "listing_count": 345,
+  "clearance_count": 55
  },
  {
   "id": "the-mobility-shop",
